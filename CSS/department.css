@@ -1,0 +1,52 @@
+.department_heading{
+    background-color: rgb(170, 238, 215);
+}  
+
+.department-section {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 40px 0 120px 0;
+}
+
+.department-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 280px;
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.department-card img {
+    width: 180px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.department-name {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+
+.department-details {
+    display: flex;
+    flex-direction: column; 
+    gap: 4px;               
+    font-size: 14px;
+    color: #444;
+}
+
+.detail-item {
+    padding: 2px 0;
+}

@@ -1,0 +1,63 @@
+.enqheading{
+    position: relative;
+    background-color:rgb(170, 238, 215);
+    width: 100%;
+}
+
+.enquiry-container {
+    width: 90%;
+    max-width: 900px;
+    margin: 30px auto; 
+    padding: 30px;
+    background-color: #eae7e7;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+
+.form-label {
+    font-weight: 500;
+}
+
+.error {
+    color: red;
+    font-size: 13px;
+    margin-top: 4px;
+}
+
+.submit-btn {
+    padding: 10px 25px;
+    background-color: #0066cc;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.submit-btn:hover {
+    background-color: #004c99;
+}
+
+.my-input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    background-color: #ffffff;
+    box-shadow: none;
+}
+
+.error-border {
+    border: 2px solid red;
+}
+
+
+@media (max-width: 768px) {
+    .enquiry-container {
+        padding: 20px;
+    }
+    .submit-btn {
+        width: 100%;
+    }
+}
+

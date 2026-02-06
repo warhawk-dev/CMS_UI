@@ -1,0 +1,85 @@
+.appheading {
+    position: relative;
+    background-color: rgb(170, 238, 215);
+    width: 100%;
+}
+
+.appsection {
+    display: flex;
+    justify-content: center;
+    padding: 30px 0;
+}
+
+.appblock {
+    width: 80%;
+    max-width: 700px;
+    background: rgb(237, 242, 241);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+.appform {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.form-group {
+    width: 48%;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group input,
+.form-group select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.submit-btn {
+    width: 120px;
+    padding: 10px;
+    border: none;
+    background: #1a2d7c;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    align-self: flex-start;
+}
+
+.error {
+    color: red;
+    font-size: 13px;
+    margin-top: 5px;
+    display: block;
+}
+
+.form-group input.error-border,
+.form-group select.error-border {
+    border: 2px solid red;
+}
+
+@media (max-width: 576px) {
+    .form-row {
+        flex-direction: column; 
+    }
+
+    .form-group {
+        width: 100%; 
+    }
+
+    .submit-btn {
+        width: 100%; 
+    }
+
+    .appblock {
+        padding: 20px;
+    }
+}

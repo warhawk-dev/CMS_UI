@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clinical Management System</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        .headerbar {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+            padding: 5px 15px;
+            width: 100%;
+            height: auto;
+            background-color: rgb(196, 226, 228);
+        }
+
+        .logo {
+            width: 90px;
+            height: 90px;
+        }
+
+        .hospital-title {
+            font-size: 26px;
+            font-weight: bold;
+            margin-right: 10px;
+            text-align: right;
+        }
+
+        @media (max-width: 576px) {
+            .headerbar {
+                flex-direction: row;
+            }
+            .hospital-title {
+                font-size: 20px;
+                text-align: right;
+            }
+            .logo {
+                width: 70px;
+                height: 70px;
+            }
+        }
+
+        a {
+            text-decoration: none;
+            color: black;
+        }
+
+        .footer-bottom {
+            background: #2f3033;
+            color: #ddd;
+            text-align: center;
+            padding: 12px;
+            font-size: 14px;
+            margin-top: 100px;
+        }
+    </style>
+    <link rel="stylesheet" href="CSS/appointment.css"> 
+<body>
+    <section class="headerbar">
+        <img class="logo" src="images/hospital logo.png" alt="logo">
+        <div class="hospital-title">CRESCENT VALLEY HOSPITAL</div>
+    </section>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top">
+        <div class="container-fluid">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+                    <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav justify-content-center mx-auto mb-2 mb-lg-0">
+                    <li class="nav-item mx-3 d-flex align-items-center">
+                        <a class="nav-link text-center" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item mx-3 d-flex align-items-center">
+                        <a class="nav-link text-center" href="index.html#about">About</a>
+                    </li>
+
+                    <li class="nav-item mx-3 d-flex align-items-center">
+                        <a class="nav-link text-center" href="department.html">Departments</a>
+                    </li>
+
+                    <li class="nav-item mx-3 d-flex align-items-center">
+                        <a class="nav-link text-center" href="doctors.html">Doctors</a>
+                    </li>
+
+                    <li class="nav-item mx-3 d-flex align-items-center">
+                        <a class="nav-link text-center" href="appointment.html">Appointment</a>
+                    </li>
+
+                    <li class="nav-item mx-3 d-flex align-items-center">
+                        <a class="nav-link text-center" href="enquire.html">Enquire Now</a>
+                    </li>
+
+                    <li class="nav-item mx-3 d-flex align-items-center">
+                        <a href="loginpage.html" class="btn btn-primary btn-sm text-white">
+                            Login
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div class="appheading">
+        <h2 style="text-align: center; padding: 30px;">BOOK AN APPOINTMENT</h2>
+        <p style="text-align: center; padding-bottom: 30px;">HOME  > APPOINTMENT</p>
+    </div>
+    <section class="appsection">
+        <div class="appblock">
+            <h3>Appointment Booking</h3>
+
+            <form class="appform">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Full Name</label>
+                        <input id="nameInput" type="text" placeholder="Full Name">
+                        <span id="nameError" class="error"></span>
+                    </div>
+                    <div class="form-group">
+                        <label>Email Id</label>
+                        <input id="emailInput" type="text" placeholder="Email Id">
+                        <span id="emailError" class="error"></span>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Phone Number</label>
+                        <input id="phoneInput" type="text" placeholder="Phone Number">
+                        <span id="phoneError" class="error"></span>
+                    </div>
+                    <div class="form-group">
+                        <label>Appointment Date</label>
+                        <input id="dateInput" type="date">
+                        <span id="dateError" class="error"></span>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Doctor</label>
+                        <select id="doctorInput">
+                            <option>Choose Doctor</option>
+                            <option>Dr. A. Rahman</option>
+                            <option>Dr. Frederick .T</option>
+                            <option>Dr. Rajan .P</option>
+                            <option>Dr. V. Dhanya</option>
+                            <option>Dr. Abhilash .K</option>
+                        </select>
+                        <span id="doctorError" class="error"></span>
+                    </div>
+                </div>
+                <button class="submit-btn" type="submit">Submit</button>
+            </form>
+
+        </div>
+    </section>
+    <div class="footer-bottom text-center py-3">© 2025 Crescent Valley Hospital. All rights reserved.</div>    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="JS/appointment.js"></script>
+</body>
+</html>

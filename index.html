@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clinical Management System</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="CSS/index.css">
+    
+    <style>
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            margin: 0;
+            padding: 0;
+            background: #f5f7fa;
+        }
+
+        /* HEADER */
+        .headerbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 5px 15px;
+            width: 100%;
+            background-color: rgb(196, 226, 228);
+        }
+        .logo { width: 90px; height: 90px; }
+        .hospital-title { font-size: 26px; font-weight: bold; }
+
+        .footer-bottom {
+            background: #2f3033;
+            color: #ddd;
+            text-align: center;
+            padding: 12px;
+            font-size: 14px;
+        }
+
+
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <section class="headerbar">
+        <img class="logo" src="images/hospital logo.png" alt="logo">
+        <div class="hospital-title">CRESCENT VALLEY HOSPITAL</div>
+    </section>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top">
+        <div class="container-fluid">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav justify-content-center mx-auto mb-2 mb-lg-0">
+                    <li class="nav-item mx-3 d-flex align-items-center"><a class="nav-link text-center" href="index.html">Home</a></li>
+                    <li class="nav-item mx-3 d-flex align-items-center"><a class="nav-link text-center" href="#about">About</a></li>
+                    <li class="nav-item mx-3 d-flex align-items-center"><a class="nav-link text-center" href="department.html">Departments</a></li>
+                    <li class="nav-item mx-3 d-flex align-items-center"><a class="nav-link text-center" href="doctors.html">Doctors</a></li>
+                    <li class="nav-item mx-3 d-flex align-items-center"><a class="nav-link text-center" href="appointment.html">Appointment</a></li>
+                    <li class="nav-item mx-3 d-flex align-items-center"><a class="nav-link text-center" href="enquire.html">Enquire Now</a></li>
+                    <li class="nav-item mx-3 d-flex align-items-center"><a href="loginpage.html" class="btn btn-primary btn-sm text-white">Login</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- COVERPAGE -->
+    <div class="container-fluid px-0">
+        <div class="coverpage">WELCOME TO CRESCENT VALLEY HOSPITAL</div>
+    </div>
+
+    <section class="about-section" id="about">
+        <div class="about-wrapper">
+            
+            <div class="about-text-block">
+                <h3 class="about-title">ABOUT US</h3>
+                <p class="about-text">
+                    Crescent Valley Hospital is committed to delivering top-quality healthcare with compassion,
+                    trust, and innovation. Our expert medical team ensures advanced treatment, modern facilities,
+                    and patient-centered care with cutting-edge technology and world-class expertise.
+                </p>
+            </div>
+
+            <div class="about-image-block">
+                <img src="https://plus.unsplash.com/premium_photo-1681997214296-9dddf5f2e3a6?q=80&w=1114&auto=format&fit=crop"
+                    alt="About Hospital">
+            </div>
+
+        </div>
+    </section>
+
+    <section class="leadership-section">
+        <div class="container">
+            <h3 class="section-title">MEET OUR LEADERSHIP</h3>
+            <div class="row g-4 justify-content-center">
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="leader-card">
+                        <img src="https://images.unsplash.com/photo-1480455624313-e29b44bbfde1?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="">
+                        <div class="leader-name">Dr. A. Rahman, MD, DM</div>
+                        <div class="leader-title">Director</div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="leader-card">
+                        <img src="https://images.unsplash.com/photo-1556157382-97eda2d62296?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="">
+                        <div class="leader-name">Dr. B. Smith, MBBS</div>
+                        <div class="leader-title">Finance Officer</div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="leader-card">
+                        <img src="https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?q=80&w=1148&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="">
+                        <div class="leader-name">Dr. C. Johnson, MD</div>
+                        <div class="leader-title">Chief Operations Officer</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="row gy-4">
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <h2 class="footer-logo">Crescent Valley Hospital</h2>
+                    <p>(0471) 559-7500</p>
+                    <p>1179 North McDowell Blvd<br>Crescent Valley, CA 94954</p>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12 footer-center">
+                    <h3>QUICK LINKS</h3>
+                    <ul>
+                        <li><a href="#">Prepare for Your Visit</a></li>
+                        <li><a href="#">Meet Our Providers</a></li>
+                        <li><a href="#">Services</a>Services</li>
+                        <li><a href="#">Locations</a></li>
+                        <li><a href="#">Insurance & Costs</a></li>
+                        <li><a href="#">Resources</a></li>
+                        <li><a href="#">Donate</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+            <div class="col-lg-4 col-md-12 footer-right">
+                <h3>FOLLOW US</h3>
+                <div class="social-icons">
+                    <a href="#" class="social-link" style="text-decoration: none; color: white;">Facebook</a><br>
+                    <a href="#" class="social-link" style="text-decoration: none;color: white;">Instagram</a><br>
+                    <a href="#" class="social-link" style="text-decoration: none;color: white;">YouTube</a>
+                </div>
+                <hr>
+                <p class="footer-note">
+                    Crescent Valley Hospital is a non-profit community-based healthcare center offering
+                    comprehensive medical, dental, and specialty services.
+                </p>
+            </div>
+            </div>
+        </div>
+    </footer>
+    <div class="footer-bottom">© 2025 Crescent Valley Hospital. All rights reserved.</div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

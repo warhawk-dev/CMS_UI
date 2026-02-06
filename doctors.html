@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clinical Management System</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="CSS/doctor.css">
+
+    <style>
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        .headerbar {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+            padding: 5px 15px;
+            width: 100%;
+            height: auto;
+            background-color: rgb(196, 226, 228);
+        }
+
+        .logo {
+            width: 90px;
+            height: 90px;
+        }
+
+        .hospital-title {
+            font-size: 26px;
+            font-weight: bold;
+            margin-right: 10px;
+            text-align: right;
+        }
+
+        @media (max-width: 576px) {
+            .headerbar {
+                flex-direction: row;
+            }
+            .hospital-title {
+                font-size: 20px;
+                text-align: right;
+            }
+            .logo {
+                width: 70px;
+                height: 70px;
+            }
+        }
+
+        a {
+            text-decoration: none;
+            color: black;
+        }
+        .footer-bottom {
+            background: #2f3033;
+            color: #ddd;
+            text-align: center;
+            padding: 12px;
+            font-size: 14px;
+        }
+
+    </style>
+
+</head>
+<body>
+    <section class="headerbar">
+        <img class="logo" src="images/hospital logo.png" alt="logo">
+        <div class="hospital-title">CRESCENT VALLEY HOSPITAL</div>
+    </section>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top">
+        <div class="container-fluid">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+                    <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav justify-content-center mx-auto mb-2 mb-lg-0">
+                    <li class="nav-item mx-3 d-flex align-items-center">
+                        <a class="nav-link text-center" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item mx-3 d-flex align-items-center">
+                        <a class="nav-link text-center" href="index.html#about">About</a>
+                    </li>
+
+                    <li class="nav-item mx-3 d-flex align-items-center">
+                        <a class="nav-link text-center" href="department.html">Departments</a>
+                    </li>
+
+                    <li class="nav-item mx-3 d-flex align-items-center">
+                        <a class="nav-link text-center" href="doctors.html">Doctors</a>
+                    </li>
+
+                    <li class="nav-item mx-3 d-flex align-items-center">
+                        <a class="nav-link text-center" href="appointment.html">Appointment</a>
+                    </li>
+
+                    <li class="nav-item mx-3 d-flex align-items-center">
+                        <a class="nav-link text-center" href="enquire.html">Enquire Now</a>
+                    </li>
+
+                    <li class="nav-item mx-3 d-flex align-items-center">
+                        <a href="loginpage.html" class="btn btn-primary btn-sm text-white">
+                            Login
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="doctor_heading">
+        <h2 style="text-align: center; padding: 30px;">DOCTORS</h2>
+        <p style="text-align: center; padding-bottom: 30px;">HOME > DOCTORS</p>
+    </div>
+
+    <section class="doctors-section container">
+        <div class="row justify-content-center g-4">
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3 d-flex justify-content-center">
+                <div class="doctor-card">
+                    <img src="https://plus.unsplash.com/premium_photo-1661764878654-3d0fc2eefcca?q=80&w=687&auto=format&fit=crop" alt="Doctor Image">
+                    <div class="doctor-name">Dr. A. Rahman, MD, DM</div>
+                    <div class="doctor-title">Hon. Senior Consultant</div>
+                    <div class="doctor-speciality">Cardiology</div>
+                    <div class="doctor-details">
+                        <div class="detail-item">Days: Mon, Tue, Wed & Fri, Thur (Appointments Only)</div>
+                        <div class="detail-item">OP Timing: 09:00AM to 01:00PM</div>
+                        <div class="detail-item">Off Day: Sat & Sun</div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3 d-flex justify-content-center">
+                <div class="doctor-card">
+                    <img src="https://images.unsplash.com/photo-1622902046580-2b47f47f5471?q=80&w=687&auto=format&fit=crop" alt="Doctor Image">
+                    <div class="doctor-name">Dr. Frederick .T, MBBS, MS</div>
+                    <div class="doctor-title">Senior Consultant</div>
+                    <div class="doctor-speciality">Orthopaedics</div>
+                    <div class="doctor-details">
+                        <div class="detail-item">Available Days: Mon–Fri</div>
+                        <div class="detail-item">OP Timing: 10:00AM–3:00PM</div>
+                        <div class="detail-item">Off Day: Sunday</div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3 d-flex justify-content-center">
+                <div class="doctor-card">
+                    <img src="https://images.unsplash.com/photo-1712215544003-af10130f8eb3?q=80&w=687&auto=format&fit=crop" alt="Doctor Image">
+                    <div class="doctor-name">Dr. Rajan .P, MD</div>
+                    <div class="doctor-title">Consultant</div>
+                    <div class="doctor-speciality">Neurology</div>
+                    <div class="doctor-details">
+                        <div class="detail-item">Available Days: Tue, Thu, Sat</div>
+                        <div class="detail-item">OP Timing: 11:00AM–1:00PM</div>
+                        <div class="detail-item">Off Day: Monday</div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3 d-flex justify-content-center">
+                <div class="doctor-card">
+                    <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?q=80&w=687&auto=format&fit=crop" alt="Doctor Image">
+                    <div class="doctor-name">Dr. V. Dhanya, M.D.S</div>
+                    <div class="doctor-title">Hon. Senior Consultant</div>
+                    <div class="doctor-speciality">Nephrology</div>
+                    <div class="doctor-details">
+                        <div class="detail-item">OP Timing: Morning & Evening only</div>
+                        <div class="detail-item">Available Days: All Days</div>
+                        <div class="detail-item">Off Day: Sunday</div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3 d-flex justify-content-center">
+                <div class="doctor-card">
+                    <img src="https://images.unsplash.com/photo-1537368910025-700350fe46c7?q=80&w=687&auto=format&fit=crop" alt="Doctor Image">
+                    <div class="doctor-name">Dr. Abhilash .K, MBBS, MD</div>
+                    <div class="doctor-title">Senior Consultant</div>
+                    <div class="doctor-speciality">General Medicine</div>
+                    <div class="doctor-details">
+                        <div class="detail-item">Available Days: Mon, Tue, Wed(M), Thu, Fri, Sat, Sun(M)</div>
+                        <div class="detail-item">Off Day: Wednesday & Sunday (Evening)</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="footer-bottom">© 2025 Crescent Valley Hospital. All rights reserved.</div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="JS/doctor.js"></script>
+</body>
+</html>
